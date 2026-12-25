@@ -1,0 +1,10 @@
+{
+  "name": "menu",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "mkdir -p public && cp index.html public/index.html"
+  },
+  "assets": {
+    "directory": "./public"
+  }
+}
